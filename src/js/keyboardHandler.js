@@ -550,3 +550,5 @@ export default KeyboardHandler;
 // Enter key matches previous line indentation
 
 // Ctrl+Slash toggles double-slash comment
+
+// Ctrl+K then Ctrl+C chord with 2s timeout FSM
