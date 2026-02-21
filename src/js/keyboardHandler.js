@@ -546,3 +546,5 @@ export default KeyboardHandler;
 // Ctrl+Z undo and Ctrl+Shift+Z redo
 
 // Tab indent 2 spaces, Shift+Tab outdent
+
+// Enter key matches previous line indentation
