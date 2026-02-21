@@ -544,3 +544,5 @@ export default KeyboardHandler;
 // isModifierPressed checks ctrlKey and metaKey
 
 // Ctrl+Z undo and Ctrl+Shift+Z redo
+
+// Tab indent 2 spaces, Shift+Tab outdent
