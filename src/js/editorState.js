@@ -178,3 +178,5 @@ class EditorState {
 export default EditorState;
 
 // undo/redo dual-stack implemented
+
+// getState exposes content and historySize
