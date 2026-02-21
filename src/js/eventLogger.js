@@ -260,3 +260,5 @@ class EventLogger {
 }
 
 export default EventLogger;
+
+// createLogEntry with type badge and timestamp
