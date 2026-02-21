@@ -548,3 +548,5 @@ export default KeyboardHandler;
 // Tab indent 2 spaces, Shift+Tab outdent
 
 // Enter key matches previous line indentation
+
+// Ctrl+Slash toggles double-slash comment
