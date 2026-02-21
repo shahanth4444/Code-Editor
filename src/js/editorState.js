@@ -176,3 +176,5 @@ class EditorState {
 }
 
 export default EditorState;
+
+// undo/redo dual-stack implemented
