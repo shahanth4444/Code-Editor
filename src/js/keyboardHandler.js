@@ -538,3 +538,5 @@ class KeyboardHandler {
 }
 
 export default KeyboardHandler;
+
+// Ctrl+S save shortcut with preventDefault
