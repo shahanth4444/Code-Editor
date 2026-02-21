@@ -262,3 +262,5 @@ class EventLogger {
 export default EventLogger;
 
 // createLogEntry with type badge and timestamp
+
+// live counters for keydown, input and action events
