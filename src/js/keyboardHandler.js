@@ -540,3 +540,5 @@ class KeyboardHandler {
 export default KeyboardHandler;
 
 // Ctrl+S save shortcut with preventDefault
+
+// isModifierPressed checks ctrlKey and metaKey
