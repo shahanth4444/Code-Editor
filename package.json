@@ -1,0 +1,24 @@
+{
+  "name": "high-performance-code-editor",
+  "version": "1.0.0",
+  "description": "A high-performance browser-based code editor with advanced keyboard event handling",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 3000",
+    "start": "npm run dev"
+  },
+  "keywords": [
+    "code-editor",
+    "keyboard-events",
+    "vscode-shortcuts",
+    "frontend",
+    "web-development"
+  ],
+  "author": "Shahanth (shahanth4444)",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
