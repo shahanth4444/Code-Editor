@@ -542,3 +542,5 @@ export default KeyboardHandler;
 // Ctrl+S save shortcut with preventDefault
 
 // isModifierPressed checks ctrlKey and metaKey
+
+// Ctrl+Z undo and Ctrl+Shift+Z redo
